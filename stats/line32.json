@@ -3,19 +3,19 @@
   "coverage": {
    "month": {
     "days": 31,
-    "observed": 267,
-    "pct": 25,
+    "observed": 270,
+    "pct": 26,
     "scheduled": 1053
    },
    "week": {
     "days": 8,
-    "observed": 41,
-    "pct": 15,
+    "observed": 44,
+    "pct": 17,
     "scheduled": 265
    },
    "year": {
     "days": 119,
-    "observed": 1834,
+    "observed": 1837,
     "pct": 45,
     "scheduled": 4073
    }
@@ -27,7 +27,7 @@
   },
   "minObs": 5,
   "onTimeThresholdMin": 5,
-  "updatedAt": "2026-12-05T09:37:44+00:00",
+  "updatedAt": "2026-12-05T18:33:08+00:00",
   "windows": {
    "month": 30,
    "week": 7,
@@ -727,21 +727,21 @@
   },
   "889439": {
    "month": {
-    "cancelledPct": 14,
+    "cancelledPct": 12,
     "cumDelayMin": 35,
     "enough": true,
     "maxDelayMin": 35,
-    "meanDelayMin": 6,
+    "meanDelayMin": 5,
     "medianDelayMin": 0,
-    "obs": 7,
-    "onTimePct": 71,
+    "obs": 8,
+    "onTimePct": 75,
     "p90DelayMin": 35,
     "recoveredPct": 0,
-    "skippedPct": 29
+    "skippedPct": 25
    },
    "week": {
     "enough": false,
-    "obs": 3
+    "obs": 4
    },
    "year": {
     "cancelledPct": 1,
@@ -750,7 +750,7 @@
     "maxDelayMin": 35,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 77,
+    "obs": 78,
     "onTimePct": 97,
     "p90DelayMin": 0,
     "recoveredPct": 3,
@@ -1088,21 +1088,30 @@
   },
   "889487": {
    "month": {
-    "cancelledPct": 20,
+    "cancelledPct": 18,
     "cumDelayMin": 0,
     "enough": true,
     "maxDelayMin": 0,
     "meanDelayMin": 0,
     "medianDelayMin": 0,
-    "obs": 10,
-    "onTimePct": 80,
+    "obs": 11,
+    "onTimePct": 82,
     "p90DelayMin": 0,
     "recoveredPct": 0,
-    "skippedPct": 20
+    "skippedPct": 18
    },
    "week": {
-    "enough": false,
-    "obs": 4
+    "cancelledPct": 0,
+    "cumDelayMin": 0,
+    "enough": true,
+    "maxDelayMin": 0,
+    "meanDelayMin": 0,
+    "medianDelayMin": 0,
+    "obs": 5,
+    "onTimePct": 100,
+    "p90DelayMin": 0,
+    "recoveredPct": 0,
+    "skippedPct": 0
    },
    "year": {
     "cancelledPct": 4,
@@ -1111,7 +1120,7 @@
     "maxDelayMin": 15,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 81,
+    "obs": 82,
     "onTimePct": 94,
     "p90DelayMin": 0,
     "recoveredPct": 0,
@@ -1120,21 +1129,21 @@
   },
   "889489": {
    "month": {
-    "cancelledPct": 17,
+    "cancelledPct": 14,
     "cumDelayMin": 25,
     "enough": true,
     "maxDelayMin": 25,
-    "meanDelayMin": 5,
+    "meanDelayMin": 4,
     "medianDelayMin": 0,
-    "obs": 6,
-    "onTimePct": 67,
+    "obs": 7,
+    "onTimePct": 71,
     "p90DelayMin": 25,
     "recoveredPct": 0,
-    "skippedPct": 50
+    "skippedPct": 43
    },
    "week": {
     "enough": false,
-    "obs": 2
+    "obs": 3
    },
    "year": {
     "cancelledPct": 1,
@@ -1143,7 +1152,7 @@
     "maxDelayMin": 60,
     "meanDelayMin": 2,
     "medianDelayMin": 0,
-    "obs": 68,
+    "obs": 69,
     "onTimePct": 94,
     "p90DelayMin": 0,
     "recoveredPct": 3,
