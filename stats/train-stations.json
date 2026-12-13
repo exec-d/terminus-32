@@ -2,7 +2,7 @@
  "meta": {
   "minObs": 5,
   "onTimeThresholdMin": 5,
-  "updatedAt": "2026-12-12T19:25:43+00:00",
+  "updatedAt": "2026-12-13T08:03:08+00:00",
   "windows": {
    "month": 30,
    "week": 7,
@@ -15,10 +15,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 300,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -37,10 +37,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 300,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -59,10 +59,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 300,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -81,10 +81,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 300,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -103,10 +103,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 300,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -125,10 +125,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 300,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -147,10 +147,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 0,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -169,10 +169,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 0,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -191,10 +191,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 0,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -213,10 +213,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 0,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -235,10 +235,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 0,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -257,10 +257,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 0,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -279,10 +279,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 10,
-     "onTimePct": 90,
+     "obs": 9,
+     "onTimePct": 89,
      "p90DelayS": 0,
-     "skippedPct": 10
+     "skippedPct": 11
     },
     "week": {
      "enough": false,
@@ -2645,10 +2645,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 8,
-     "onTimePct": 75,
+     "obs": 7,
+     "onTimePct": 71,
      "p90DelayS": 0,
-     "skippedPct": 25
+     "skippedPct": 29
     },
     "week": {
      "enough": false,
@@ -2667,10 +2667,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 78,
+     "obs": 8,
+     "onTimePct": 75,
      "p90DelayS": 0,
-     "skippedPct": 22
+     "skippedPct": 25
     },
     "week": {
      "enough": false,
@@ -2689,10 +2689,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2711,10 +2711,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2733,10 +2733,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2755,10 +2755,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2777,10 +2777,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2799,10 +2799,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2821,10 +2821,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2843,10 +2843,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2865,10 +2865,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2887,10 +2887,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -2909,10 +2909,10 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 9,
-     "onTimePct": 89,
+     "obs": 8,
+     "onTimePct": 88,
      "p90DelayS": 0,
-     "skippedPct": 11
+     "skippedPct": 12
     },
     "week": {
      "enough": false,
@@ -3234,17 +3234,21 @@
    "87722025": {
     "month": {
      "enough": true,
-     "medianDelayS": 600,
-     "obs": 5,
-     "onTimePct": 40,
+     "medianDelayS": 2100,
+     "obs": 6,
+     "onTimePct": 33,
      "p90DelayS": 4200,
      "skippedPct": 0
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 3
     }
@@ -3252,17 +3256,21 @@
    "87723197": {
     "month": {
      "enough": true,
-     "medianDelayS": 300,
-     "obs": 5,
-     "onTimePct": 60,
+     "medianDelayS": 1800,
+     "obs": 6,
+     "onTimePct": 50,
      "p90DelayS": 4200,
      "skippedPct": 0
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 90,
+     "obs": 97,
+     "onTimePct": 89,
      "p90DelayS": 300,
      "skippedPct": 3
     }
@@ -3270,17 +3278,21 @@
    "87723700": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1800,
-     "skippedPct": 40
+     "medianDelayS": 1800,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3288,17 +3300,21 @@
    "87723718": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1800,
-     "skippedPct": 40
+     "medianDelayS": 1800,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3306,17 +3322,21 @@
    "87723726": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1800,
-     "skippedPct": 40
+     "medianDelayS": 1800,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3324,17 +3344,21 @@
    "87723734": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1800,
-     "skippedPct": 40
+     "medianDelayS": 1800,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3342,17 +3366,21 @@
    "87723742": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1500,
-     "skippedPct": 40
+     "medianDelayS": 1500,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3360,17 +3388,21 @@
    "87723759": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1500,
-     "skippedPct": 40
+     "medianDelayS": 1500,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3378,17 +3410,21 @@
    "87723767": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1500,
-     "skippedPct": 40
+     "medianDelayS": 1500,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3396,17 +3432,21 @@
    "87723783": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1500,
-     "skippedPct": 40
+     "medianDelayS": 1500,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
+     "obs": 97,
+     "onTimePct": 88,
      "p90DelayS": 300,
      "skippedPct": 5
     }
@@ -3414,35 +3454,43 @@
    "87723791": {
     "month": {
      "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1500,
-     "skippedPct": 40
+     "medianDelayS": 1500,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
+     "skippedPct": 33
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 89,
-     "p90DelayS": 0,
+     "obs": 97,
+     "onTimePct": 88,
+     "p90DelayS": 300,
      "skippedPct": 5
     }
    },
    "87743005": {
     "month": {
      "enough": true,
-     "medianDelayS": 600,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 1500,
+     "medianDelayS": 1500,
+     "obs": 6,
+     "onTimePct": 33,
+     "p90DelayS": 4200,
      "skippedPct": 0
+    },
+    "week": {
+     "enough": false,
+     "obs": 1
     },
     "year": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 96,
-     "onTimePct": 90,
+     "obs": 97,
+     "onTimePct": 89,
      "p90DelayS": 300,
      "skippedPct": 3
     }
@@ -3714,7 +3762,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3736,7 +3784,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3758,7 +3806,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3780,7 +3828,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3802,7 +3850,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3824,7 +3872,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3846,7 +3894,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3868,7 +3916,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3890,7 +3938,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3912,7 +3960,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3934,7 +3982,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -3956,7 +4004,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -4207,12 +4255,8 @@
   "889425": {
    "87721001": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -4231,7 +4275,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4253,7 +4297,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4275,7 +4319,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4297,7 +4341,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4319,7 +4363,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4341,7 +4385,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4363,7 +4407,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4385,7 +4429,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4407,7 +4451,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4429,7 +4473,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4451,7 +4495,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4473,7 +4517,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 6,
+     "obs": 5,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -4496,7 +4540,7 @@
    "87721001": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4510,7 +4554,7 @@
    "87722025": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4524,7 +4568,7 @@
    "87723197": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4538,7 +4582,7 @@
    "87723700": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4552,7 +4596,7 @@
    "87723718": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4566,7 +4610,7 @@
    "87723726": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4580,7 +4624,7 @@
    "87723734": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4594,7 +4638,7 @@
    "87723742": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4608,7 +4652,7 @@
    "87723759": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4622,7 +4666,7 @@
    "87723767": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4636,7 +4680,7 @@
    "87723783": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4650,7 +4694,7 @@
    "87723791": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -4664,7 +4708,7 @@
    "87743005": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -5770,7 +5814,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5792,7 +5836,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5814,7 +5858,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5836,7 +5880,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5858,7 +5902,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5880,7 +5924,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5902,7 +5946,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5924,7 +5968,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5946,7 +5990,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5968,7 +6012,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -5990,7 +6034,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -6012,7 +6056,7 @@
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -6041,12 +6085,8 @@
    },
    "87723197": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6059,12 +6099,8 @@
    },
    "87723700": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6077,12 +6113,8 @@
    },
    "87723718": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6095,12 +6127,8 @@
    },
    "87723726": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6113,12 +6141,8 @@
    },
    "87723734": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6131,12 +6155,8 @@
    },
    "87723742": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6149,12 +6169,8 @@
    },
    "87723759": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6167,12 +6183,8 @@
    },
    "87723767": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6185,12 +6197,8 @@
    },
    "87723783": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6203,12 +6211,8 @@
    },
    "87723791": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6221,12 +6225,8 @@
    },
    "87743005": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 100,
-     "p90DelayS": 0,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -6243,7 +6243,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
+     "obs": 6,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -6265,7 +6265,7 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
+     "obs": 6,
      "onTimePct": 100,
      "p90DelayS": 0,
      "skippedPct": 0
@@ -6287,8 +6287,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6309,8 +6309,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6331,8 +6331,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6353,8 +6353,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6375,8 +6375,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6397,8 +6397,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6419,8 +6419,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6441,8 +6441,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6463,8 +6463,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6485,8 +6485,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6507,8 +6507,8 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 86,
+     "obs": 6,
+     "onTimePct": 83,
      "p90DelayS": 600,
      "skippedPct": 0
     },
@@ -6974,10 +6974,6 @@
      "p90DelayS": 600,
      "skippedPct": 0
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -6995,10 +6991,6 @@
      "onTimePct": 89,
      "p90DelayS": 600,
      "skippedPct": 0
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -7018,10 +7010,6 @@
      "p90DelayS": 600,
      "skippedPct": 0
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -7039,10 +7027,6 @@
      "onTimePct": 89,
      "p90DelayS": 600,
      "skippedPct": 0
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -7062,10 +7046,6 @@
      "p90DelayS": 600,
      "skippedPct": 0
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -7083,10 +7063,6 @@
      "onTimePct": 89,
      "p90DelayS": 600,
      "skippedPct": 0
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -7106,10 +7082,6 @@
      "p90DelayS": 600,
      "skippedPct": 0
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -7127,10 +7099,6 @@
      "onTimePct": 89,
      "p90DelayS": 600,
      "skippedPct": 0
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -7150,10 +7118,6 @@
      "p90DelayS": 600,
      "skippedPct": 0
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -7171,10 +7135,6 @@
      "onTimePct": 89,
      "p90DelayS": 600,
      "skippedPct": 0
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -7194,10 +7154,6 @@
      "p90DelayS": 600,
      "skippedPct": 0
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -7215,10 +7171,6 @@
      "onTimePct": 89,
      "p90DelayS": 600,
      "skippedPct": 0
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -7705,12 +7657,8 @@
   "889475": {
    "87721001": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7727,12 +7675,8 @@
    },
    "87722025": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7749,12 +7693,8 @@
    },
    "87723197": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7771,12 +7711,8 @@
    },
    "87723700": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7793,12 +7729,8 @@
    },
    "87723718": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7815,12 +7747,8 @@
    },
    "87723726": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7837,12 +7765,8 @@
    },
    "87723734": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7859,12 +7783,8 @@
    },
    "87723742": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7881,12 +7801,8 @@
    },
    "87723759": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7903,12 +7819,8 @@
    },
    "87723767": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7925,12 +7837,8 @@
    },
    "87723783": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7947,12 +7855,8 @@
    },
    "87723791": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7969,12 +7873,8 @@
    },
    "87743005": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 80,
-     "p90DelayS": 600,
-     "skippedPct": 0
+     "enough": false,
+     "obs": 4
     },
     "week": {
      "enough": false,
@@ -7994,7 +7894,7 @@
    "87721001": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8008,7 +7908,7 @@
    "87722025": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8022,7 +7922,7 @@
    "87723197": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8036,7 +7936,7 @@
    "87723700": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8050,7 +7950,7 @@
    "87723718": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8064,7 +7964,7 @@
    "87723726": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8078,7 +7978,7 @@
    "87723734": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8092,7 +7992,7 @@
    "87723742": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8106,7 +8006,7 @@
    "87723759": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8120,7 +8020,7 @@
    "87723767": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8134,7 +8034,7 @@
    "87723783": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8148,7 +8048,7 @@
    "87723791": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -8162,7 +8062,7 @@
    "87743005": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "year": {
      "enough": true,
@@ -9332,10 +9232,6 @@
      "p90DelayS": 0,
      "skippedPct": 12
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -9353,10 +9249,6 @@
      "onTimePct": 88,
      "p90DelayS": 0,
      "skippedPct": 12
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9376,10 +9268,6 @@
      "p90DelayS": 0,
      "skippedPct": 12
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -9397,10 +9285,6 @@
      "onTimePct": 88,
      "p90DelayS": 0,
      "skippedPct": 12
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9420,10 +9304,6 @@
      "p90DelayS": 0,
      "skippedPct": 12
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -9441,10 +9321,6 @@
      "onTimePct": 88,
      "p90DelayS": 0,
      "skippedPct": 12
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9464,10 +9340,6 @@
      "p90DelayS": 0,
      "skippedPct": 12
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -9485,10 +9357,6 @@
      "onTimePct": 88,
      "p90DelayS": 0,
      "skippedPct": 12
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9508,10 +9376,6 @@
      "p90DelayS": 0,
      "skippedPct": 12
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -9529,10 +9393,6 @@
      "onTimePct": 88,
      "p90DelayS": 0,
      "skippedPct": 12
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9552,10 +9412,6 @@
      "p90DelayS": 0,
      "skippedPct": 12
     },
-    "week": {
-     "enough": false,
-     "obs": 1
-    },
     "year": {
      "enough": true,
      "medianDelayS": 0,
@@ -9573,10 +9429,6 @@
      "onTimePct": 88,
      "p90DelayS": 0,
      "skippedPct": 12
-    },
-    "week": {
-     "enough": false,
-     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9591,12 +9443,8 @@
   "889489": {
    "87721001": {
     "month": {
-     "enough": true,
-     "medianDelayS": 0,
-     "obs": 5,
-     "onTimePct": 40,
-     "p90DelayS": 0,
-     "skippedPct": 60
+     "enough": false,
+     "obs": 4
     },
     "year": {
      "enough": true,
@@ -9611,14 +9459,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9633,14 +9481,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1200,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9655,14 +9503,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9677,14 +9525,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9699,14 +9547,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9721,14 +9569,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9743,14 +9591,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9765,14 +9613,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9787,14 +9635,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9809,14 +9657,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9831,14 +9679,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9853,14 +9701,14 @@
     "month": {
      "enough": true,
      "medianDelayS": 0,
-     "obs": 7,
-     "onTimePct": 71,
-     "p90DelayS": 1500,
-     "skippedPct": 14
+     "obs": 6,
+     "onTimePct": 83,
+     "p90DelayS": 0,
+     "skippedPct": 17
     },
     "week": {
      "enough": false,
-     "obs": 2
+     "obs": 1
     },
     "year": {
      "enough": true,
@@ -9876,7 +9724,7 @@
    "87722025": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -9894,7 +9742,7 @@
    "87723197": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -9912,7 +9760,7 @@
    "87723700": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -9930,7 +9778,7 @@
    "87723718": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -9948,7 +9796,7 @@
    "87723726": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -9966,7 +9814,7 @@
    "87723734": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -9984,7 +9832,7 @@
    "87723742": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -10002,7 +9850,7 @@
    "87723759": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -10020,7 +9868,7 @@
    "87723767": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -10038,7 +9886,7 @@
    "87723783": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -10056,7 +9904,7 @@
    "87723791": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
@@ -10074,7 +9922,7 @@
    "87743005": {
     "month": {
      "enough": false,
-     "obs": 4
+     "obs": 3
     },
     "week": {
      "enough": false,
