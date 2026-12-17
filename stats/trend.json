@@ -1,7 +1,7 @@
 {
  "meta": {
   "onTimeThresholdMin": 5,
-  "updatedAt": "2026-12-16T15:44:02+00:00"
+  "updatedAt": "2026-12-17T09:13:46+00:00"
  },
  "points": [
   {
@@ -999,6 +999,12 @@
    "date": "2026-12-16",
    "obs": 15,
    "onTimePct": 93
+  },
+  {
+   "cancelledPct": 0,
+   "date": "2026-12-17",
+   "obs": 3,
+   "onTimePct": 100
   }
  ]
 }
