@@ -3,19 +3,19 @@
   "coverage": {
    "month": {
     "days": 31,
-    "observed": 240,
+    "observed": 241,
     "pct": 22,
     "scheduled": 1108
    },
    "week": {
     "days": 8,
-    "observed": 64,
-    "pct": 22,
+    "observed": 65,
+    "pct": 23,
     "scheduled": 287
    },
    "year": {
     "days": 132,
-    "observed": 1948,
+    "observed": 1949,
     "pct": 43,
     "scheduled": 4543
    }
@@ -27,7 +27,7 @@
   },
   "minObs": 5,
   "onTimeThresholdMin": 5,
-  "updatedAt": "2026-12-18T16:24:30+00:00",
+  "updatedAt": "2026-12-18T20:40:49+00:00",
   "windows": {
    "month": 30,
    "week": 7,
@@ -780,12 +780,21 @@
   },
   "889441": {
    "month": {
-    "enough": false,
-    "obs": 4
+    "cancelledPct": 0,
+    "cumDelayMin": 0,
+    "enough": true,
+    "maxDelayMin": 0,
+    "meanDelayMin": 0,
+    "medianDelayMin": 0,
+    "obs": 5,
+    "onTimePct": 100,
+    "p90DelayMin": 0,
+    "recoveredPct": 0,
+    "skippedPct": 0
    },
    "week": {
     "enough": false,
-    "obs": 1
+    "obs": 2
    },
    "year": {
     "cancelledPct": 2,
@@ -794,7 +803,7 @@
     "maxDelayMin": 10,
     "meanDelayMin": 0,
     "medianDelayMin": 0,
-    "obs": 54,
+    "obs": 55,
     "onTimePct": 96,
     "p90DelayMin": 0,
     "recoveredPct": 4,
