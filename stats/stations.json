@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T11:54:24+00:00"
+  "updatedAt": "2026-12-22T18:36:12+00:00"
  },
  "stations": [
   {
    "meanDelayS": 58,
    "medianDelayS": 0,
    "name": "Bourg-en-Bresse",
-   "obs": 2257,
+   "obs": 2262,
    "order": 0,
    "skippedPct": 2,
    "uic": "87743005"
@@ -16,7 +16,7 @@
    "meanDelayS": 51,
    "medianDelayS": 0,
    "name": "Servas - Lent",
-   "obs": 2257,
+   "obs": 2262,
    "order": 1,
    "skippedPct": 2,
    "uic": "87723791"
@@ -25,16 +25,16 @@
    "meanDelayS": 52,
    "medianDelayS": 0,
    "name": "Saint-Paul-de-Varax",
-   "obs": 2257,
+   "obs": 2262,
    "order": 2,
    "skippedPct": 2,
    "uic": "87723783"
   },
   {
-   "meanDelayS": 55,
+   "meanDelayS": 54,
    "medianDelayS": 0,
    "name": "Marlieux - Ch\u00e2tillon",
-   "obs": 2257,
+   "obs": 2262,
    "order": 3,
    "skippedPct": 2,
    "uic": "87723767"
@@ -43,7 +43,7 @@
    "meanDelayS": 53,
    "medianDelayS": 0,
    "name": "Villars-les-Dombes",
-   "obs": 2434,
+   "obs": 2439,
    "order": 4,
    "skippedPct": 3,
    "uic": "87723759"
@@ -52,7 +52,7 @@
    "meanDelayS": 49,
    "medianDelayS": 0,
    "name": "Saint-Marcel en Dombes",
-   "obs": 2201,
+   "obs": 2205,
    "order": 5,
    "skippedPct": 3,
    "uic": "87723742"
@@ -61,7 +61,7 @@
    "meanDelayS": 49,
    "medianDelayS": 0,
    "name": "Saint-Andr\u00e9-de-Corcy",
-   "obs": 2201,
+   "obs": 2205,
    "order": 6,
    "skippedPct": 3,
    "uic": "87723734"
@@ -70,16 +70,16 @@
    "meanDelayS": 49,
    "medianDelayS": 0,
    "name": "Mionnay",
-   "obs": 2161,
+   "obs": 2165,
    "order": 7,
    "skippedPct": 3,
    "uic": "87723726"
   },
   {
-   "meanDelayS": 50,
+   "meanDelayS": 49,
    "medianDelayS": 0,
    "name": "Les \u00c9chets",
-   "obs": 2161,
+   "obs": 2165,
    "order": 8,
    "skippedPct": 3,
    "uic": "87723718"
@@ -88,16 +88,16 @@
    "meanDelayS": 53,
    "medianDelayS": 0,
    "name": "Sathonay - Rillieux",
-   "obs": 2434,
+   "obs": 2439,
    "order": 9,
    "skippedPct": 3,
    "uic": "87723700"
   },
   {
-   "meanDelayS": 55,
+   "meanDelayS": 54,
    "medianDelayS": 0,
    "name": "Lyon Part Dieu",
-   "obs": 2434,
+   "obs": 2439,
    "order": 10,
    "skippedPct": 2,
    "uic": "87723197"
@@ -106,7 +106,7 @@
    "meanDelayS": 50,
    "medianDelayS": 0,
    "name": "Lyon Perrache",
-   "obs": 2421,
+   "obs": 2426,
    "order": 11,
    "skippedPct": 2,
    "uic": "87722025"
@@ -115,7 +115,7 @@
    "meanDelayS": 44,
    "medianDelayS": 0,
    "name": "Lyon Vaise",
-   "obs": 1413,
+   "obs": 1415,
    "order": 12,
    "skippedPct": 4,
    "uic": "87721001"
