@@ -3,19 +3,19 @@
   "coverage": {
    "month": {
     "days": 31,
-    "observed": 268,
-    "pct": 25,
+    "observed": 270,
+    "pct": 26,
     "scheduled": 1052
    },
    "week": {
     "days": 8,
-    "observed": 91,
-    "pct": 39,
+    "observed": 93,
+    "pct": 40,
     "scheduled": 231
    },
    "year": {
     "days": 139,
-    "observed": 2025,
+    "observed": 2027,
     "pct": 43,
     "scheduled": 4732
    }
@@ -27,7 +27,7 @@
   },
   "minObs": 5,
   "onTimeThresholdMin": 5,
-  "updatedAt": "2026-12-25T10:54:44+00:00",
+  "updatedAt": "2026-12-25T17:27:47+00:00",
   "windows": {
    "month": 30,
    "week": 7,
@@ -715,15 +715,24 @@
     "maxDelayMin": 0,
     "meanDelayMin": 0,
     "medianDelayMin": 0,
-    "obs": 10,
+    "obs": 11,
     "onTimePct": 100,
     "p90DelayMin": 0,
     "recoveredPct": 0,
     "skippedPct": 0
    },
    "week": {
-    "enough": false,
-    "obs": 4
+    "cancelledPct": 0,
+    "cumDelayMin": 0,
+    "enough": true,
+    "maxDelayMin": 0,
+    "meanDelayMin": 0,
+    "medianDelayMin": 0,
+    "obs": 5,
+    "onTimePct": 100,
+    "p90DelayMin": 0,
+    "recoveredPct": 0,
+    "skippedPct": 0
    },
    "year": {
     "cancelledPct": 2,
@@ -732,7 +741,7 @@
     "maxDelayMin": 30,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 89,
+    "obs": 90,
     "onTimePct": 93,
     "p90DelayMin": 5,
     "recoveredPct": 2,
@@ -1153,21 +1162,30 @@
   },
   "889485": {
    "month": {
-    "cancelledPct": 10,
+    "cancelledPct": 9,
     "cumDelayMin": 10,
     "enough": true,
     "maxDelayMin": 5,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 10,
-    "onTimePct": 90,
+    "obs": 11,
+    "onTimePct": 91,
     "p90DelayMin": 5,
     "recoveredPct": 0,
-    "skippedPct": 10
+    "skippedPct": 9
    },
    "week": {
-    "enough": false,
-    "obs": 4
+    "cancelledPct": 20,
+    "cumDelayMin": 5,
+    "enough": true,
+    "maxDelayMin": 5,
+    "meanDelayMin": 1,
+    "medianDelayMin": 0,
+    "obs": 5,
+    "onTimePct": 80,
+    "p90DelayMin": 5,
+    "recoveredPct": 0,
+    "skippedPct": 20
    },
    "year": {
     "cancelledPct": 2,
@@ -1176,11 +1194,11 @@
     "maxDelayMin": 30,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 88,
+    "obs": 89,
     "onTimePct": 94,
     "p90DelayMin": 5,
     "recoveredPct": 2,
-    "skippedPct": 5
+    "skippedPct": 4
    }
   },
   "889487": {
