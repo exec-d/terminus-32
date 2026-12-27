@@ -3,19 +3,19 @@
   "coverage": {
    "month": {
     "days": 31,
-    "observed": 255,
+    "observed": 257,
     "pct": 26,
     "scheduled": 997
    },
    "week": {
     "days": 8,
-    "observed": 76,
-    "pct": 38,
+    "observed": 78,
+    "pct": 39,
     "scheduled": 200
    },
    "year": {
     "days": 141,
-    "observed": 2038,
+    "observed": 2040,
     "pct": 43,
     "scheduled": 4763
    }
@@ -27,7 +27,7 @@
   },
   "minObs": 5,
   "onTimeThresholdMin": 5,
-  "updatedAt": "2026-12-27T09:43:06+00:00",
+  "updatedAt": "2026-12-27T16:45:07+00:00",
   "windows": {
    "month": 30,
    "week": 7,
@@ -702,7 +702,7 @@
     "maxDelayMin": 0,
     "meanDelayMin": 0,
     "medianDelayMin": 0,
-    "obs": 11,
+    "obs": 12,
     "onTimePct": 100,
     "p90DelayMin": 0,
     "recoveredPct": 0,
@@ -710,7 +710,7 @@
    },
    "week": {
     "enough": false,
-    "obs": 3
+    "obs": 4
    },
    "year": {
     "cancelledPct": 2,
@@ -719,7 +719,7 @@
     "maxDelayMin": 30,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 90,
+    "obs": 91,
     "onTimePct": 93,
     "p90DelayMin": 5,
     "recoveredPct": 2,
@@ -1123,21 +1123,30 @@
   },
   "889485": {
    "month": {
-    "cancelledPct": 9,
+    "cancelledPct": 8,
     "cumDelayMin": 10,
     "enough": true,
     "maxDelayMin": 5,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 11,
-    "onTimePct": 91,
+    "obs": 12,
+    "onTimePct": 92,
     "p90DelayMin": 5,
     "recoveredPct": 0,
-    "skippedPct": 9
+    "skippedPct": 8
    },
    "week": {
-    "enough": false,
-    "obs": 4
+    "cancelledPct": 20,
+    "cumDelayMin": 5,
+    "enough": true,
+    "maxDelayMin": 5,
+    "meanDelayMin": 1,
+    "medianDelayMin": 0,
+    "obs": 5,
+    "onTimePct": 80,
+    "p90DelayMin": 5,
+    "recoveredPct": 0,
+    "skippedPct": 20
    },
    "year": {
     "cancelledPct": 2,
@@ -1146,7 +1155,7 @@
     "maxDelayMin": 30,
     "meanDelayMin": 1,
     "medianDelayMin": 0,
-    "obs": 89,
+    "obs": 90,
     "onTimePct": 94,
     "p90DelayMin": 5,
     "recoveredPct": 2,
